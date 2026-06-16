@@ -1,0 +1,6 @@
+{
+  "name": "FaunaSense",
+  "description": "AI-powered animal behavior translator & veterinary triage assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
